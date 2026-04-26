@@ -29,7 +29,7 @@ class AudioDSP:
             frames_per_buffer=CHUNK
         )
         self.filter_type = 'allpass'
-        self.cutoff = 10000
+        self.cutoff = 2000
         self.zi = None
 
     def apply_filter(self, data):
